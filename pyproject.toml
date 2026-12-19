@@ -1,0 +1,23 @@
+[project]
+name = "avatar-video"
+version = "0.1.0"
+description = "Thai talking-avatar video from a Blender model and a speech file"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "bpy==5.0.1",
+    "numpy<2.4",
+    # driver 535 supports CUDA 12.2 at most: cu121 builds only
+    "torch==2.5.1+cu121",
+    "torchaudio==2.5.1+cu121",
+    "transformers<4.50",
+    "pythainlp",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu121" }]
+torchaudio = [{ index = "pytorch-cu121" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
