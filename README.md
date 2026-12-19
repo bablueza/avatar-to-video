@@ -12,8 +12,6 @@
 
 ![ขั้นตอนจาก avatar เป็นวิดีโอ](docs/workflow.jpeg)
 
-> หมายเหตุ: ในรูป ช่อง "แยกพยางค์+สระ" ระบุว่ายังเขียนด้วยมือ ปัจจุบันทำอัตโนมัติด้วย pythainlp แล้ว
-
 ## สิ่งที่ต้องมี
 
 - Linux, NVIDIA GPU (ทดสอบบน A100, driver 535), `ffmpeg`, [uv](https://docs.astral.sh/uv/)
